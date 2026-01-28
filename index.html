@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Martin DECOMPOIX</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Martin Decompoix</a>
+        <ul class="nav-links">
+            <li class="dropdown">
+                <a href="#parcours" class="dropbtn">Parcours <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#formation">Formation</a>
+                    <a href="#experiences">Expériences Pro.</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#projets" class="dropbtn">Projets <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="index.html?filter=all#projets">Tous</a>
+                    <a href="index.html?filter=web#projets">Web</a>
+                    <a href="index.html?filter=mobile#projets">Mobile</a>
+                    <a href="index.html?filter=data#projets">Data</a>
+                    <a href="index.html?filter=design#projets">Design</a>
+                </div>
+            </li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#contact" class="btn-contact">Me contacter</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>MARTIN <br><span>DECOMPOIX</span></h1>
+            <p class="subtitle">Étudiant Ingénieur en Développement Full Stack & Gestion de Projet. Je combine expertise technique et vision produit pour concevoir des solutions numériques innovantes, du code au pilotage opérationnel.</p>
+            
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                À la recherche d'un stage de 4 mois
+            </div>
+            
+            <a href="cv.pdf" class="btn-cv" target="_blank">Télécharger mon CV <i class="fas fa-download"></i></a>
+            
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/martin-decompoix/" target="_blank" class="icon-circle"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:martin.decompoix@edu.ece.fr" class="icon-circle"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/martin.png" alt="Martin Decompoix">
+            <div class="fade-overlay"></div>
+        </div>
+        
+    </section>
+
+    <section id="parcours" class="section-parcours">
+        <h2 class="section-title">MON PARCOURS</h2>
+        
+        <div id="formation" class="parcours-container">
+            <!-- Colonne Formation -->
+            <div class="parcours-column">
+                <h3><i class="fas fa-graduation-cap"></i> Formation</h3>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_ece.png" alt="Logo École">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2022 - 2027</span>
+                        <h4>Diplome d'Ingénieur</h4>
+                        <p>ECE - Paris</p>
+                        <p>Spécialisation Full Stack JS, Architecture logicielle et DevOps.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_knu.png" alt="Logo École">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2024 - 2024</span>
+                        <h4>Échange Universitaire</h4>
+                        <p>Kyungpook National University - Daegu, Corée du Sud</p>
+                        <p>Gestion de projet agile, UX/UI Design et développement front-end.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_lycee.png" alt="Logo Université">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2018 - 2021</span>
+                        <h4>Baccalauréat</h4>
+                        <p>Lycée Julien-Wittmer - Charolles</p>
+                        <p>Bases de l'algorithmique, Java, C++, et gestion de bases de données.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_enac.png" alt="Logo Lycée">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2018</span>
+                        <h4>Brevet d'Initiation à l'Aéronautique</h4>
+                        <p>ENAC - Saint-Yan</p>
+                        <p>Option Mathématiques et Sciences de l'Ingénieur. Mention Bien.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Nouveau conteneur large spécifique pour les Expériences -->
+        <div id="experiences" class="experience-container">
+            <div class="parcours-column experience-column">
+                <h3><i class="fas fa-briefcase"></i> Expériences Pro.</h3>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_lyreco.png" alt="Logo Entreprise">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2023 - Aujourd'hui</span>
+                        <h4>Développeur Full Stack</h4>
+                        <p>Tech Solutions - Paris</p>
+                        <p>Développement d'applications web React/Node.js, architecture micro-services et CI/CD.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_lyreco.png" alt="Logo Entreprise">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2022 - 2023</span>
+                        <h4>Stage Assistant Chef de Projet</h4>
+                        <p>Agence Web - Lyon</p>
+                        <p>Gestion de projet agile, relation client et intégration web.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_bnp.png" alt="Logo Entreprise">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2021 - 2022</span>
+                        <h4>Développeur Front-End</h4>
+                        <p>Freelance - Remote</p>
+                        <p>Création de sites vitrines et e-commerce pour divers clients avec React et Shopify.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-logo">
+                        <img src="images/logo_emmaus.png" alt="Logo Entreprise">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2020 - 2021</span>
+                        <h4>Stage Développeur Web</h4>
+                        <p>Start-up Innovante - Bordeaux</p>
+                        <p>Participation au développement d'une plateforme SaaS et maintenance corrective.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="section-projets">
+        <h2 class="section-title">MES PROJETS</h2>
+        
+        <!-- Filtres Projets -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="data">Data</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="carousel-container">
+            <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            
+            <div class="carousel-view">
+                <!-- Projet 1 -->
+                <a href="project-1.html" class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="images/projet_cric.png" alt="Projet 1">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">MODELISATION 3D</span>
+                        <h3>Cric Hydraulique d'Atelier</h3>
+                        <p>Modélisation fonctionnelle et dynamique sous Fusion 360.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Projet 2 -->
+                <a href="project-2.html" class="project-card" data-category="data">
+                    <div class="project-image">
+                        <img src="images/logo.png" alt="Projet 2">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">DATA</span>
+                        <h3>Dashboard Analytics</h3>
+                        <p>Tableau de bord interactif pour visualiser des données complexes.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Projet 3 -->
+                <a href="project-3.html" class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="images/logo.png" alt="Projet 3">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">WEB DESIGN</span>
+                        <h3>Site Vitrine</h3>
+                        <p>Site web responsive avec animations modernes pour une agence.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Projet 4 -->
+                <a href="project-4.html" class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="images/logo.png" alt="Projet 4">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">WEB APP</span>
+                        <h3>Task Manager</h3>
+                        <p>Application de gestion de tâches type Trello avec Drag & Drop.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Projet 5 -->
+                <a href="project-5.html" class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="images/projet_moteur.png" alt="Projet 5">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">MODELISATION 3D</span>
+                        <h3>Portfolio Photo</h3>
+                        <p>Galerie photo immersive avec transitions fluides.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Projet 6 -->
+                <a href="project-6.html" class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="images/logo.png" alt="Projet 6">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">MOBILE</span>
+                        <h3>App Mobile Fitness</h3>
+                        <p>Suivi d'entraînement et nutrition sur React Native.</p>
+                        <span class="read-more"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section id="competences" class="section-competences">
+        <h2 class="section-title">MES COMPÉTENCES</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <h3>Front-End</h3>
+                <ul>
+                    <li>HTML5 / CSS3 / SASS</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React.js / Redux</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <h3>Back-End</h3>
+                <ul>
+                    <li>Node.js / Express</li>
+                    <li>PHP / Symfony</li>
+                    <li>MySQL / MongoDB</li>
+                    <li>API REST / GraphQL</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                <h3>Outils & DevOps</h3>
+                <ul>
+                    <li>Git / GitHub</li>
+                    <li>Docker</li>
+                    <li>AWS (EC2, S3)</li>
+                    <li>Figma / Adobe XD</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-users"></i></div>
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Méthode Agile / Scrum</li>
+                    <li>Gestion de projet</li>
+                    <li>Travail d'équipe</li>
+                    <li>Anglais Courant (C1)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Certification Design Banner -->
+        <div class="certification-banner">
+            <div class="cert-logo">
+                <img src="images/logo_gdp.png" alt="Logo Certification">
+            </div>
+            <div class="cert-content">
+                <span class="cert-meta">2025 • École Centrale - Lille</span>
+                <h4>Certification Gestion de Projet</h4>
+                <p>Validation des compétences en gestion de projet, Agile et Scrum.</p>
+            </div>
+            <div class="cert-icon">
+                <i class="fas fa-certificate"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos" class="section-apropos">
+        <h2 class="section-title">À PROPOS</h2>
+        <div class="apropos-container">
+            <div class="apropos-text">
+                <p>Développeur passionné, j'aime concevoir des solutions numériques qui allient performance technique et design soigné. Mon parcours m'a permis d'acquérir une vision globale du développement web, du back-end robuste aux interfaces front-end interactives.</p>
+                <p>Curieux et rigoureux, je m'efforce de rester à la pointe des nouvelles technologies pour proposer les meilleures solutions à mes clients et collaborateurs. Quand je ne code pas, je m'intéresse à l'UX Design et à l'entrepreneuriat.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2 class="footer-title">À LA RECHERCHE DE <br><span>MON PROCHAIN STAGE</span></h2>
+                <p>Actuellement en [Ta Formation], je recherche un stage de [Durée] mois en [Ton Domaine] dès [Mois/Année]. Mobile dans toute la France (et à l'international), je suis ouvert à toute opportunité.</p>
+                <a href="cv.pdf" class="btn-cv" target="_blank">Télécharger mon CV <i class="fas fa-download"></i></a>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-info">
+                    <h3>Contact</h3>
+                    <p><a href="mailto:martin.decompoix@edu.ece.fr">martin.decompoix@edu.ece.fr</a></p>
+                    <p><a href="tel:+33681787184">+33 6 81 78 71 84</a></p>
+                </div>
+                
+                <div class="footer-info">
+                    <h3>Réseaux Sociaux</h3>
+                    <div class="social-links-footer">
+                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-info">
+                    <h3>Localisation</h3>
+                    <p>Boulogne-Billancourt (92100), France</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Martin Decompoix. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

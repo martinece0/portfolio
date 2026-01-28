@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Photo | Martin Decompoix</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Martin Decompoix</a>
+        <ul class="nav-links">
+            <li class="dropdown">
+                <a href="index.html#parcours" class="dropbtn">Parcours <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="index.html#formation">Formation</a>
+                    <a href="index.html#experiences">Expériences Pro.</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="index.html#projets" class="dropbtn">Projets <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="index.html?filter=all#projets">Tous</a>
+                    <a href="index.html?filter=web#projets">Web</a>
+                    <a href="index.html?filter=mobile#projets">Mobile</a>
+                    <a href="index.html?filter=data#projets">Data</a>
+                    <a href="index.html?filter=design#projets">Design</a>
+                </div>
+            </li>
+            <li><a href="index.html#competences">Compétences</a></li>
+            <li><a href="index.html#a-propos">À propos</a></li>
+            <li><a href="index.html#contact" class="btn-contact">Me contacter</a></li>
+        </ul>
+    </nav>
+
+    <section class="project-detail-section">
+        <div class="project-header">
+            <span class="project-category" style="color: var(--accent-color); font-weight: 700; letter-spacing: 1px;">DESIGN</span>
+            <h1>Portfolio Photographe</h1>
+            <p class="subtitle">Galerie photo immersive avec transitions fluides et mise en page type maçonnerie.</p>
+        </div>
+
+        <div class="project-gallery">
+            <div class="gallery-track">
+                <div class="gallery-slide"><img src="images/logo.png" alt="Galerie"></div>
+                <div class="gallery-slide"><img src="images/logo.png" alt="Lightbox"></div>
+                <div class="gallery-slide"><img src="images/logo.png" alt="Mobile view"></div>
+            </div>
+        </div>
+
+        <div class="project-content">
+            <h2>Contexte du projet</h2>
+            <p>Site portfolio pour un photographe professionnel souhaitant exposer ses clichés en haute définition sans compromettre la vitesse de chargement.</p>
+            
+            <h2>Défis Techniques</h2>
+            <p>Gestion du chargement progressif des images (Lazy Loading) et création d'une grille "Masonry" responsive qui s'adapte à toutes les tailles d'écran.</p>
+            
+            <h2>Technologies utilisées</h2>
+            <ul style="margin-top: 1rem; list-style: inside; color: var(--text-secondary);">
+                <li>React.js</li>
+                <li>Framer Motion (Transitions)</li>
+                <li>Cloudinary (Optimisation images)</li>
+                <li>Styled Components</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h2 class="footer-title">À LA RECHERCHE DE <br><span>MON PROCHAIN STAGE</span></h2>
+                <p>Actuellement en [Ta Formation], je recherche un stage de [Durée] mois en [Ton Domaine] dès [Mois/Année]. Mobile dans toute la France (et à l'international), je suis ouvert à toute opportunité.</p>
+                <a href="cv.pdf" class="btn-cv" target="_blank">Télécharger mon CV <i class="fas fa-download"></i></a>
+            </div>
+            <div class="footer-right">
+                <div class="footer-info">
+                    <h3>Contact</h3>
+                    <p><a href="mailto:martin.decompoix@edu.ece.fr">martin.decompoix@edu.ece.fr</a></p>
+                    <p><a href="tel:+33681787184">+33 6 81 78 71 84</a></p>
+                </div>
+                
+                <div class="footer-info">
+                    <h3>Réseaux Sociaux</h3>
+                    <div class="social-links-footer">
+                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-info">
+                    <h3>Localisation</h3>
+                    <p>Boulogne-Billancourt (92100), France</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Martin Decompoix. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
